@@ -1,0 +1,11 @@
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite*
+*.db
+__pycache__/
+.DS_Store
+Thumbs.db
